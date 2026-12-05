@@ -1,13 +1,15 @@
 # 👩🏻‍💻 Cassandra Sullivan 
 
-**Data Scientist | Agentic AI Systems | Multimodal Intelligence | Applied ML at Scale**
+**Data Scientist building practical AI, experimentation and decision support products.**
 
-I build production-grade AI systems that combine **LLMs, computer vision, speech, and behavioral analytics** into unified, decision-making pipelines.
+I like working on messy problems where the answer is not just “did the metric go up?” but “what happened, can we trust it, who did it help, and what should we do next?”
 
-Currently working as a Data Scientist, I focus on turning messy, unstructured data into **scalable intelligence systems** that drive real-world impact.
+My work sits at the intersection of data science, causal inference, product analytics, and AI systems. I build projects that turn analysis into something a product, marketing, or operations team can actually use.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cassandra--msullivan-0A66C2?logo=linkedin)](https://www.linkedin.com/in/cassandra-msullivan/)
 [![Email](https://img.shields.io/badge/Email-caseymr96@gmail.com-EA4335?logo=gmail)](mailto:caseymr96@gmail.com)
+
+---
 
 ---
 ## What I Do
