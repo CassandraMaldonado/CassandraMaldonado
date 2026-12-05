@@ -10,14 +10,14 @@ My work sits at the intersection of data science, causal inference, product anal
 [![Email](https://img.shields.io/badge/Email-caseymr96@gmail.com-EA4335?logo=gmail)](mailto:caseymr96@gmail.com)
 
 ---
+## What I work on
 
----
-## What I Do
-- Design **agentic AI systems** that reason, act, and orchestrate across tools.  
-- Build **multimodal pipelines** (video, speech, text, structured data). 
-- Apply **LLMs + RAG + embeddings** for decision intelligence.  
-- Translate complex ML into **business-facing products and insights**. 
-- Productionize models with **end-to-end pipelines, evaluation, and monitoring**.
+- Product experimentation and causal measurement
+- AI product evaluation, quality, safety, and cost tradeoffs
+- Marketplace and growth analytics
+- Decision tools built with Python, Streamlit, SQL, and APIs
+- Turning complicated analysis into clear recommendations
+
 
 ---
 ## 🧠 Featured Work
