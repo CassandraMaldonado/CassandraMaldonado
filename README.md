@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Cassandra Sullivan 
+# 👩🏻‍💻 Cassandra Sullivan
 
 **Data Scientist building practical AI, experimentation and decision support products.**
 
