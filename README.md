@@ -92,21 +92,10 @@ Python · SQL · XGBoost · Prophet · ARIMA · Embeddings · Vector DBs
 
 ## What Makes My Work Different
 
-Most data science stops at models.  
-I build **systems that think, act, and scale.**
-
-- From prediction -> decision intelligence.  
-- From dashboards -> autonomous agents.
-- From structured data -> multimodal reasoning systems.  
 
 ---
 
 ## Current Focus
-
-- Agentic AI systems for real-world decision making  .
-- Multimodal AI (video, speech, behavior).
-- LLM evaluation and reliability.
-- AI systems that bridge research -> production.  
 
 ---
 
