@@ -103,6 +103,15 @@ Streamlit · FastAPI · Plotly · Docker · GitHub · APIs · testing
 
 ---
 
+## Currently interested in
+
+- Data science for AI products
+- Product experimentation and causal inference
+- Marketplace, ads, and growth analytics
+- LLM quality, evaluation, and reliability
+- Building decision tools people can actually use
+
+---
 
 ## 🤝 Always Learning  
 My journey is about combining economics, data science and AI to build solutions that make an impact. I am continuously learning, exploring and sharing through projects here.  
