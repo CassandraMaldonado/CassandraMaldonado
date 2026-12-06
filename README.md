@@ -22,33 +22,6 @@ My work sits at the intersection of data science, causal inference, product anal
 ---
 ## 🧠 Featured Work
 
-### 🤖 Agentic AI Data Analyst (Multi-Agent System)
-Developed a system of specialized agents that collaborate to generate insights and decisions:
-- Market Intelligence Agent. 
-- Sentiment Analysis Agent.  
-- Macro Agent. 
-- Forecasting Agent. 
-- Risk Agent (volatility and downside modeling).
-- Strategy Agent.
-
-**Core Idea**
-
-Move from dashboards -> **autonomous decision systems**
-
----
-
-### 🧑‍⚕️ Healthcare LLM (Fine-Tuned + RAG)
-- Fine-tuned LLM using LoRA on medical datasets.  
-- Built RAG pipeline with semantic retrieval.  
-- Evaluated using faithfulness, relevance, and recall metrics.
-- Applied to clinical QA and radiology reasoning.
- 
----
-
-### 📊 MLOps + Production ML Systems
-- Built end-to-end pipelines with deployment and monitoring.  
-- Implemented drift detection and model performance tracking.
-- Designed systems that connect **model outputs to business impact**.
 ---
 
 ## 🧰 Tech Stack
