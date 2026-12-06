@@ -75,20 +75,18 @@ It includes budget tracking, vendor comparisons, payment reminders, attendance s
 **What I can talk about:** product thinking, building useful tools from lived experience, Streamlit, data modeling, and user-centered design.
 
 ---
+## How I approach data science
 
-## 🧰 Tech Stack
+I do not see data science as just building a model or making a dashboard.
 
-**AI / ML**
-LLMs · RAG · Prompt Engineering · LoRA · NLP · Computer Vision · Time Series  
+I care about the full decision:
 
-**Agentic Systems**
-Multi-agent architectures · Tool-augmented LLMs · Decision orchestration  
+1. Is the question well-defined?
+2. Is the data and experiment design trustworthy?
+3. What are the tradeoffs and risks?
+4. How should a team act on the result?
 
-**Cloud & Infra**
-Azure AI Foundry · Azure ML · BigQuery · Vertex AI  
-
-**Data & Modeling**
-Python · SQL · XGBoost · Prophet · ARIMA · Embeddings · Vector DBs  
+That is why my projects include diagnostics, uncertainty, guardrails, and clear recommendations—not just charts or model scores.
 
 ---
 
