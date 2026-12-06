@@ -90,16 +90,7 @@ That is why my projects include diagnostics, uncertainty, guardrails, and clear 
 
 ---
 
-## What Makes My Work Different
-
-
----
-
-## Current Focus
-
----
-
 ## 🤝 Always Learning  
-My journey is about combining economics, data science, and AI to build solutions that make an impact. I am continuously learning, exploring, and sharing through projects here.  
+My journey is about combining economics, data science and AI to build solutions that make an impact. I am continuously learning, exploring and sharing through projects here.  
 
 🌐 Connect on [LinkedIn](https://www.linkedin.com/in/cassandra-msullivan)  
