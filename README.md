@@ -90,6 +90,20 @@ That is why my projects include diagnostics, uncertainty, guardrails, and clear 
 
 ---
 
+## Tools I use
+
+**Data science and analytics**  
+Python · SQL · pandas · NumPy · SciPy · scikit-learn · causal inference · experimentation · forecasting
+
+**AI and applied ML**  
+LLM evaluation · RAG · embeddings · NLP · computer vision · multimodal analysis · prompt design
+
+**Product and deployment**  
+Streamlit · FastAPI · Plotly · Docker · GitHub · APIs · testing
+
+---
+
+
 ## 🤝 Always Learning  
 My journey is about combining economics, data science and AI to build solutions that make an impact. I am continuously learning, exploring and sharing through projects here.  
 
