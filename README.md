@@ -33,7 +33,7 @@ My work sits at the intersection of data science, causal inference, product anal
 Did an AI feature actually help, or did it only increase engagement?  
 LaunchLens combines experiment results with quality, safety, latency, cost, and segment-level results to recommend whether to scale, iterate, or pause.
 
-<a href="YOUR_LAUNCHLENS_REPO_LINK">
+<a href="https://github.com/CassandraMaldonado/LaunchLens">
   <img src="https://img.shields.io/badge/View%20project-LaunchLens-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
