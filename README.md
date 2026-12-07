@@ -18,9 +18,95 @@ My work sits at the intersection of data science, causal inference, product anal
 - Decision tools built with Python, Streamlit, SQL, and APIs
 - Turning complicated analysis into clear recommendations
 
-
 ---
 ## Featured Work
+
+## Things I’ve built
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚀 LaunchLens  
+**AI product launch decision tool**
+
+Did an AI feature actually help, or did it only increase engagement?  
+LaunchLens combines experiment results with quality, safety, latency, cost, and segment-level results to recommend whether to scale, iterate, or pause.
+
+<a href="YOUR_LAUNCHLENS_REPO_LINK">
+  <img src="https://img.shields.io/badge/View%20project-LaunchLens-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%">
+
+### 📣 BrandLift Lab  
+**Causal measurement for brand campaigns**
+
+I built this to measure whether a campaign caused incremental impact, not just whether exposed users converted more. It includes synthetic control, placebo testing, creative-fatigue checks, and budget recommendations.
+
+<a href="YOUR_BRANDLIFT_REPO_LINK">
+  <img src="https://img.shields.io/badge/View%20project-BrandLift%20Lab-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### ⚖️ Equilibrium Lab  
+**Marketplace experimentation simulator**
+
+A product change can improve one side of a marketplace while hurting the other. This project evaluates rider, driver, and marketplace outcomes together before recommending a rollout.
+
+<a href="YOUR_EQUILIBRIUM_REPO_LINK">
+  <img src="https://img.shields.io/badge/View%20project-Equilibrium%20Lab-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%">
+
+### 🛡️ PrismGuard  
+**AI quality and reliability evaluation**
+
+PrismGuard checks whether an AI feature is ready to scale by looking at quality, safety, calibration, latency, and inference cost—not just one model score.
+
+<a href="YOUR_PRISMGUARD_REPO_LINK">
+  <img src="https://img.shields.io/badge/View%20project-PrismGuard-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 💍 WeddingOps  
+**Wedding planning dashboard**
+
+I started this while planning my own wedding. It brings vendor payments, budget tracking, RSVPs, guest-count scenarios, and seating into one practical tool.
+
+<a href="YOUR_WEDDINGOPS_REPO_LINK">
+  <img src="https://img.shields.io/badge/View%20project-WeddingOps-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%">
+
+### What ties these together
+
+I build projects around decisions people actually have to make:
+
+- Should we launch this?
+- Did this campaign work?
+- Who benefits or gets hurt?
+- What should we do next?
+- Can someone use the analysis without reading a notebook?
+
+</td>
+</tr>
+</table>
 
 ---
 ## How I approach data science
