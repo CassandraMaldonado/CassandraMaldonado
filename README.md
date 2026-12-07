@@ -87,7 +87,7 @@ PrismGuard checks whether an AI feature is ready to scale by looking at quality,
 
 I started this while planning my own wedding. It brings vendor payments, budget tracking, RSVPs, guest-count scenarios, and seating into one practical tool.
 
-<a href="YOUR_WEDDINGOPS_REPO_LINK">
+<a href="https://github.com/CassandraMaldonado/Wedding_ops">
   <img src="https://img.shields.io/badge/View%20project-WeddingOps-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
