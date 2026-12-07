@@ -72,7 +72,7 @@ A product change can improve one side of a marketplace while hurting the other. 
 
 PrismGuard checks whether an AI feature is ready to scale by looking at quality, safety, calibration, latency, and inference cost—not just one model score.
 
-<a href="YOUR_PRISMGUARD_REPO_LINK">
+<a href="https://github.com/CassandraMaldonado/PrismGuard">
   <img src="https://img.shields.io/badge/View%20project-PrismGuard-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
