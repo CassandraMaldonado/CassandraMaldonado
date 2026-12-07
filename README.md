@@ -20,32 +20,7 @@ My work sits at the intersection of data science, causal inference, product anal
 
 
 ---
-## 🧠 Featured Work
-
-### [LaunchLens](YOUR_LAUNCHLENS_REPO_LINK)
-A tool for deciding whether an AI product launch is actually ready to scale.
-
-I built this around a question I find interesting: engagement can go up, but did the feature improve the experience overall? LaunchLens looks at experiment results alongside quality, latency, safety, cost, and different user segments before recommending whether to scale, iterate, or pause.
-
-### [BrandLift Lab](YOUR_BRANDLIFT_REPO_LINK)
-A way to measure whether a brand campaign drove real incremental results.
-
-Instead of comparing exposed and unexposed users, I use comparable markets to estimate what would likely have happened without the campaign. The project also looks at creative fatigue, possible spillover, and how to allocate the next budget.
-
-### [Equilibrium Lab](YOUR_EQUILIBRIUM_REPO_LINK)
-A marketplace experiment simulator for product changes that affect both riders and drivers.
-
-I made this because “the metric went up” is not always enough in a two-sided marketplace. It looks at conversion, wait times, driver earnings, cancellations, and access across neighborhoods before making a rollout recommendation.
-
-### [PrismGuard](YOUR_PRISMGUARD_REPO_LINK)
-An AI evaluation project for checking whether a feature is useful, safe, and worth the cost.
-
-It brings together quality, safety, latency, calibration, and inference cost. I wanted to build something that reflects the real tradeoffs teams have to make before putting an AI feature in front of more users.
-
-### [WeddingOps](YOUR_WEDDINGOPS_REPO_LINK)
-A wedding planning dashboard I started while planning my own wedding.
-
-It keeps track of vendors, payments, budget, RSVPs, guest-count scenarios, and seating. This one is more personal, but it was a good way to build something practical around a problem I am actively dealing with.
+## Featured Work
 
 ---
 ## How I approach data science
