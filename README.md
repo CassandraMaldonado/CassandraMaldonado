@@ -109,6 +109,8 @@ I build projects around decisions people actually have to make:
 </table>
 
 ---
+
+
 ## How I approach data science
 
 I do not see data science as just building a model or making a dashboard.
