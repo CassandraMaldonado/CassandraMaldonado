@@ -92,7 +92,9 @@ I started this while planning my own wedding. It brings vendor payments, budget 
 </a>
 
 </td>
-<td width="50%">
+<td colspan="2">
+
+---
 
 ### What ties these together
 
@@ -102,14 +104,9 @@ I build projects around decisions people actually have to make:
 - Did this campaign work?
 - Who benefits or gets hurt?
 - What should we do next?
-- Can someone use the analysis without reading a notebook?
-
-</td>
-</tr>
-</table>
+- Can someone use the analysis without reading a notebook.
 
 ---
-
 
 ## How I approach data science
 
