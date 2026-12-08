@@ -45,7 +45,7 @@ LaunchLens combines experiment results with quality, safety, latency, cost, and 
 
 I built this to measure whether a campaign caused incremental impact, not just whether exposed users converted more. It includes synthetic control, placebo testing, creative-fatigue checks, and budget recommendations.
 
-<a href="YOUR_BRANDLIFT_REPO_LINK">
+<a href="https://github.com/CassandraMaldonado/BrandLift-Lab">
   <img src="https://img.shields.io/badge/View%20project-BrandLift%20Lab-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
