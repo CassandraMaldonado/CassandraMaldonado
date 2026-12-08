@@ -60,7 +60,7 @@ I built this to measure whether a campaign caused incremental impact, not just w
 
 A product change can improve one side of a marketplace while hurting the other. This project evaluates rider, driver, and marketplace outcomes together before recommending a rollout.
 
-<a href="YOUR_EQUILIBRIUM_REPO_LINK">
+<a href="https://github.com/CassandraMaldonado/Equilibrium-Lab">
   <img src="https://img.shields.io/badge/View%20project-Equilibrium%20Lab-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
