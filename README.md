@@ -19,8 +19,6 @@ My work sits at the intersection of data science, causal inference, product anal
 - Turning complicated analysis into clear recommendations
 
 ---
-## Featured Work
-
 ## Things I’ve built
 
 <table>
@@ -82,6 +80,9 @@ PrismGuard checks whether an AI feature is ready to scale by looking at quality,
 <tr>
 <td width="50%">
 
+<tr>
+<td colspan="2">
+
 ### 💍 WeddingOps  
 **Wedding planning dashboard**
 
@@ -92,19 +93,8 @@ I started this while planning my own wedding. It brings vendor payments, budget 
 </a>
 
 </td>
-<td colspan="2">
-
----
-
-### What ties these together
-
-I build projects around decisions people actually have to make:
-
-- Should we launch this?
-- Did this campaign work?
-- Who benefits or gets hurt?
-- What should we do next?
-- Can someone use the analysis without reading a notebook.
+</tr>
+</table>
 
 ---
 
